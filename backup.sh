@@ -16,5 +16,4 @@ function create_backup() {
 }
 
 create_backup
-
-echo "Backup completed"
+echo "Backup completed success"
